@@ -95,3 +95,7 @@ Logs: `state\logs\bridge.<date>.log` (14 days). `BRIDGE_LOG` sets the filter, fo
 | `src/bot/commands.rs` | Slash and text commands |
 | `src/bot/reaper.rs` | Deletes due messages, sweeps `auto-delete <N>s` markers |
 | `Install-Service.ps1` | Build, install, update, uninstall |
+
+## License
+
+MIT, see [LICENSE](LICENSE).
